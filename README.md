@@ -10,8 +10,8 @@ Optimized for performance, reliability and full compatibility with the latest Be
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Minecraft_Bedrock-1.26.60-blue?style=for-the-badge">
-<img src="https://img.shields.io/badge/Protocol-2225-blue?style=for-the-badge">
+<img src="https://img.shields.io/badge/Minecraft_Bedrock-1.26.70-blue?style=for-the-badge">
+<img src="https://img.shields.io/badge/Protocol-2259-blue?style=for-the-badge">
 
 </div>
 
@@ -48,13 +48,7 @@ Optimized for performance, reliability and full compatibility with the latest Be
   <tbody>
     <tr>
       <td align="center"><b>26.70</b></td>
-      <td align="center"><code>2238</code></td>
-      <td align="center">Windows / Linux (<code>x86_64</code>)</td>
-      <td align="center"><img src="https://img.shields.io/badge/Upcoming-dfb317?style=flat-square" alt="Upcoming"></td>
-    </tr>
-    <tr>
-      <td align="center"><b>26.60</b></td>
-      <td align="center"><code>2225</code></td>
+      <td align="center"><code>2259</code></td>
       <td align="center">Windows / Linux (<code>x86_64</code>)</td>
       <td align="center"><img src="https://img.shields.io/badge/Supported-2ea44f?style=flat-square" alt="Supported"></td>
     </tr>
